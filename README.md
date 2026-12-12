@@ -19,6 +19,7 @@ Sponsors get perks across all my projects, [more info here](https://sponsor.seri
 You can find me in the following places:  
 
 - [Discord](https://discord.com/users/410036441129943050)
+- [Discord server](https://link.seria.moe/dc)
 - [Email](mailto:hi@seria.moe)
 - [LINE](https://line.me/ti/p/O4Y5UUJSqK)
 
@@ -30,8 +31,8 @@ You can find me in the following places:
 - [seriaati/hoyo-codes](https://github.com/seriaati/hoyo-codes) - API to get gift codes for Hoyoverse games (`1 day ago`)
 - [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A feature-rich, easy to use, beautifully designed Discord bot made for Hoyoverse gamers (`1 day ago`)
 - [seriaati/hadal](https://github.com/seriaati/hadal) - A web game where rarer answers take you deeper into the sea (`1 day ago`)
-- [seriaati/hb-site](https://github.com/seriaati/hb-site) - Hoyo Buddy official website (`1 day ago`)
 - [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) - Hoyo Buddy documentation (`1 day ago`)
+- [seriaati/hb-site](https://github.com/seriaati/hb-site) - Hoyo Buddy official website (`1 day ago`)
 
 ## Recent Stars
 
