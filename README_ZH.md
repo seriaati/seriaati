@@ -19,6 +19,7 @@
 你可以在下列地方找到我:  
 
 - [Discord](https://discord.com/users/410036441129943050)
+- [Discord 伺服器](https://link.seria.moe/dc)
 - [Email](mailto:hi@seria.moe)
 - [LINE](https://line.me/ti/p/O4Y5UUJSqK)
 
