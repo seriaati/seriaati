@@ -19,6 +19,7 @@ Sponsors get perks across all my projects, [more info here](https://sponsor.seri
 You can find me in the following places:  
 
 - [Discord](https://discord.com/users/410036441129943050)
+- [Discord server](https://link.seria.moe/dc)
 - [Email](mailto:hi@seria.moe)
 - [LINE](https://line.me/ti/p/O4Y5UUJSqK)
 
