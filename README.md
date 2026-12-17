@@ -28,11 +28,11 @@ You can find me in the following places:
 ## Recent Contributions
 
 
+- [seriaati/embed-fixer](https://github.com/seriaati/embed-fixer) - Feature-rich Discord bot for fixing social media embeds (`today`)
 - [seriaati/seria-bot](https://github.com/seriaati/seria-bot) - Discord bot for Seria's Discord server (`today`)
-- [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A Discord bot made for Hoyoverse gamers (`today`)
-- [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) - Hoyo Buddy documentation (`today`)
-- [seriaati/mochi](https://github.com/seriaati/mochi) - A small personal dashboard for managing freelance work (`today`)
-- [seriaati/enka-py-assets](https://github.com/seriaati/enka-py-assets) - A repo that generates and stores the assets for enka.py (`today`)
+- [seriaati/enka-py-assets](https://github.com/seriaati/enka-py-assets) - A repo that generates and stores the assets for enka.py (`1 day ago`)
+- [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A Discord bot made for Hoyoverse gamers (`1 day ago`)
+- [seriaati/enka-py](https://github.com/seriaati/enka-py) - Async API wrapper for Enka Network written in Python. Supports GI, HSR, and ZZZ (`1 day ago`)
 
 ## Recent Stars
 
@@ -46,9 +46,9 @@ You can find me in the following places:
 ## Recent PRs
 
 
-- [docs: trim sponsor perks and marketing copy from docs pages](https://github.com/seriaati/hoyo-buddy-wiki/pull/185) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`today`)
-- [docs(release-notes): add v1.20.0](https://github.com/seriaati/hoyo-buddy-wiki/pull/184) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 day ago`)
-- [docs: retitle site and intro so they don't pose as the homepage](https://github.com/seriaati/hoyo-buddy-wiki/pull/183) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`5 days ago`)
+- [docs: trim sponsor perks and marketing copy from docs pages](https://github.com/seriaati/hoyo-buddy-wiki/pull/185) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 day ago`)
+- [docs(release-notes): add v1.20.0](https://github.com/seriaati/hoyo-buddy-wiki/pull/184) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`2 days ago`)
+- [docs: retitle site and intro so they don't pose as the homepage](https://github.com/seriaati/hoyo-buddy-wiki/pull/183) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`6 days ago`)
 - [docs(features): add Petit Planet support](https://github.com/seriaati/hoyo-buddy-wiki/pull/182) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 week ago`)
 - [docs: improve readme](https://github.com/seriaati/hoyo-buddy-wiki/pull/181) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`2 weeks ago`)
 
