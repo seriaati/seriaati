@@ -28,16 +28,16 @@ You can find me in the following places:
 ## Recent Contributions
 
 
-- [seriaati/undoom](https://github.com/seriaati/undoom) - Stop the doom, keep the scroll (`today`)
-- [seriaati/hoyo-update-notifier](https://github.com/seriaati/hoyo-update-notifier) - Notify via Discord webhook whenever a Hoyoverse game is updated, in maintenance, or has preload available. (`1 day ago`)
-- [seriaati/fixthreads](https://github.com/seriaati/fixthreads) - Fixes Meta's Threads metadata for sites like Discord, Telegram, etc. (`2 days ago`)
-- [seriaati/hb-site](https://github.com/seriaati/hb-site) - Hoyo Buddy official website (`2 days ago`)
-- [seriaati/seria-bot](https://github.com/seriaati/seria-bot) - Discord bot for Seria's Discord server (`3 days ago`)
+- [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A Discord bot made for Hoyoverse gamers (`today`)
+- [seriaati/genshin.py](https://github.com/seriaati/genshin.py) - API wrapper for HoYoLAB/Miyoushe API built on asyncio and pydantic. (`today`)
+- [seriaati/undoom](https://github.com/seriaati/undoom) - Stop the doom, keep the scroll (`1 day ago`)
+- [seriaati/hoyo-update-notifier](https://github.com/seriaati/hoyo-update-notifier) - Notify via Discord webhook whenever a Hoyoverse game is updated, in maintenance, or has preload available. (`2 days ago`)
+- [seriaati/hb-site](https://github.com/seriaati/hb-site) - Hoyo Buddy official website (`3 days ago`)
 
 ## Recent Stars
 
 
-- [finchett/Mizune](https://github.com/finchett/Mizune) - Learn Japanese from the shows you love: a video player with a dictionary built into the subtitles. macOS, Windows, Linux, Android. (`4 days ago`)
+- [finchett/Mizune](https://github.com/finchett/Mizune) - Learn Japanese from the shows you love: a video player with a dictionary built into the subtitles. macOS, Windows, Linux, Android. (`5 days ago`)
 - [seriaati/fxrednote](https://github.com/seriaati/fxrednote) - Fixes rednote (小红书 / xiaohongshu) link previews on Discord (`3 weeks ago`)
 - [seriaati/undoom](https://github.com/seriaati/undoom) - Stop the doom, keep the scroll (`3 weeks ago`)
 - [seriaati/touhou-chess-analyzer](https://github.com/seriaati/touhou-chess-analyzer) - Card-aware move analyzer for Touhou Chess (`3 weeks ago`)
@@ -46,7 +46,7 @@ You can find me in the following places:
 ## Recent PRs
 
 
-- [docs: trim sponsor perks and marketing copy from docs pages](https://github.com/seriaati/hoyo-buddy-wiki/pull/185) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`6 days ago`)
+- [docs: trim sponsor perks and marketing copy from docs pages](https://github.com/seriaati/hoyo-buddy-wiki/pull/185) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 week ago`)
 - [docs(release-notes): add v1.20.0](https://github.com/seriaati/hoyo-buddy-wiki/pull/184) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 week ago`)
 - [docs: retitle site and intro so they don't pose as the homepage](https://github.com/seriaati/hoyo-buddy-wiki/pull/183) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 week ago`)
 - [docs(features): add Petit Planet support](https://github.com/seriaati/hoyo-buddy-wiki/pull/182) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`2 weeks ago`)
