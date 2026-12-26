@@ -28,17 +28,17 @@
 ## 近期貢獻
 
 
+- [seriaati/create-release](https://github.com/seriaati/create-release) - CI to create release (`today`)
 - [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A Discord bot made for Hoyoverse gamers (`today`)
-- [seriaati/genshin.py](https://github.com/seriaati/genshin.py) - API wrapper for HoYoLAB/Miyoushe API built on asyncio and pydantic. (`today`)
-- [seriaati/yatta](https://github.com/seriaati/yatta) - Async API wrapper for Project Yatta (sr.yatta.moe) written in Python (`today`)
-- [seriaati/embed-fixer](https://github.com/seriaati/embed-fixer) - Feature-rich Discord bot for fixing social media embeds (`2 days ago`)
-- [seriaati/fxkemono](https://github.com/seriaati/fxkemono) - Better Discord embeds for Kemono links. (`2 days ago`)
+- [seriaati/update-ver-num](https://github.com/seriaati/update-ver-num) - CI to update project version number in pyproject.toml (`today`)
+- [seriaati/genshin.py](https://github.com/seriaati/genshin.py) - API wrapper for HoYoLAB/Miyoushe API built on asyncio and pydantic. (`1 day ago`)
+- [seriaati/yatta](https://github.com/seriaati/yatta) - Async API wrapper for Project Yatta (sr.yatta.moe) written in Python (`1 day ago`)
 
 ## 近期 Stars
 
 
 - [finchett/Mizune](https://github.com/finchett/Mizune) - Learn Japanese from the shows you love: a video player with a dictionary built into the subtitles. macOS, Windows, Linux, Android. (`1 week ago`)
-- [seriaati/fxrednote](https://github.com/seriaati/fxrednote) - Fixes rednote (小红书 / xiaohongshu) link previews on Discord (`3 weeks ago`)
+- [seriaati/fxrednote](https://github.com/seriaati/fxrednote) - Fixes rednote (小红书 / xiaohongshu) link previews on Discord (`4 weeks ago`)
 - [seriaati/undoom](https://github.com/seriaati/undoom) - Stop the doom, keep the scroll (`4 weeks ago`)
 - [seriaati/touhou-chess-analyzer](https://github.com/seriaati/touhou-chess-analyzer) - Card-aware move analyzer for Touhou Chess (`4 weeks ago`)
 - [seriaati/hadal](https://github.com/seriaati/hadal) - A web game where rarer answers take you deeper into the sea (`1 month ago`)
@@ -46,11 +46,11 @@
 ## 近期 PR
 
 
+- [docs(release-notes): add v2026.12.26](https://github.com/seriaati/hoyo-buddy-wiki/pull/186) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`today`)
 - [docs: trim sponsor perks and marketing copy from docs pages](https://github.com/seriaati/hoyo-buddy-wiki/pull/185) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 week ago`)
 - [docs(release-notes): add v1.20.0](https://github.com/seriaati/hoyo-buddy-wiki/pull/184) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 week ago`)
 - [docs: retitle site and intro so they don't pose as the homepage](https://github.com/seriaati/hoyo-buddy-wiki/pull/183) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`2 weeks ago`)
 - [docs(features): add Petit Planet support](https://github.com/seriaati/hoyo-buddy-wiki/pull/182) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`3 weeks ago`)
-- [docs: improve readme](https://github.com/seriaati/hoyo-buddy-wiki/pull/181) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`3 weeks ago`)
 
 # 我的專案
 
