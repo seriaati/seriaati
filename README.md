@@ -31,8 +31,8 @@ You can find me in the following places:
 - [seriaati/create-release](https://github.com/seriaati/create-release) - CI to create release (`today`)
 - [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A Discord bot made for Hoyoverse gamers (`today`)
 - [seriaati/update-ver-num](https://github.com/seriaati/update-ver-num) - CI to update project version number in pyproject.toml (`today`)
+- [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) - Hoyo Buddy documentation (`today`)
 - [seriaati/genshin.py](https://github.com/seriaati/genshin.py) - API wrapper for HoYoLAB/Miyoushe API built on asyncio and pydantic. (`1 day ago`)
-- [seriaati/yatta](https://github.com/seriaati/yatta) - Async API wrapper for Project Yatta (sr.yatta.moe) written in Python (`1 day ago`)
 
 ## Recent Stars
 
