@@ -28,11 +28,11 @@ You can find me in the following places:
 ## Recent Contributions
 
 
-- [seriaati/hb-site](https://github.com/seriaati/hb-site) - Hoyo Buddy official website (`today`)
-- [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A Discord bot made for Hoyoverse gamers (`6 days ago`)
-- [seriaati/create-release](https://github.com/seriaati/create-release) - CI to create release (`6 days ago`)
-- [seriaati/update-ver-num](https://github.com/seriaati/update-ver-num) - CI to update project version number in pyproject.toml (`6 days ago`)
-- [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) - Hoyo Buddy documentation (`6 days ago`)
+- [seriaati/hoyo-buddy](https://github.com/seriaati/hoyo-buddy) - A Discord bot made for Hoyoverse gamers (`today`)
+- [seriaati/embed-fixer](https://github.com/seriaati/embed-fixer) - Feature-rich Discord bot for fixing social media embeds (`today`)
+- [seriaati/create-release](https://github.com/seriaati/create-release) - CI to create release (`today`)
+- [seriaati/hb-site](https://github.com/seriaati/hb-site) - Hoyo Buddy official website (`1 day ago`)
+- [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) - Hoyo Buddy documentation (`1 week ago`)
 
 ## Recent Stars
 
@@ -46,8 +46,8 @@ You can find me in the following places:
 ## Recent PRs
 
 
-- [feat(seo): add a landing page for each game in every language](https://github.com/seriaati/hb-site/pull/24) on [seriaati/hb-site](https://github.com/seriaati/hb-site) (`1 day ago`)
-- [docs(release-notes): add v2026.12.26](https://github.com/seriaati/hoyo-buddy-wiki/pull/186) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`6 days ago`)
+- [feat(seo): add a landing page for each game in every language](https://github.com/seriaati/hb-site/pull/24) on [seriaati/hb-site](https://github.com/seriaati/hb-site) (`2 days ago`)
+- [docs(release-notes): add v2026.12.26](https://github.com/seriaati/hoyo-buddy-wiki/pull/186) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`1 week ago`)
 - [docs: trim sponsor perks and marketing copy from docs pages](https://github.com/seriaati/hoyo-buddy-wiki/pull/185) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`2 weeks ago`)
 - [docs(release-notes): add v1.20.0](https://github.com/seriaati/hoyo-buddy-wiki/pull/184) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`2 weeks ago`)
 - [docs: retitle site and intro so they don't pose as the homepage](https://github.com/seriaati/hoyo-buddy-wiki/pull/183) on [seriaati/hoyo-buddy-wiki](https://github.com/seriaati/hoyo-buddy-wiki) (`3 weeks ago`)
